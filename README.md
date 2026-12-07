@@ -10,3 +10,6 @@ Contexte/besoin du travail : Un Laboratoire électrique doit respecter des condi
 - [ ] Pilotage chauffage et déshumidificateur en fonction des seuils
 - [x] Configuration des seuils et alertes sur le dashboard.
 - [x] Esp32 connecté sur le wifi
+
+> [!NOTE]
+> Vous pouvez accéder au [Dashboard Ada](https://io.adafruit.com/Nicolas_Perez/dashboards/miniprojet-iot) ici.
