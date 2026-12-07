@@ -10,3 +10,6 @@ Contexte/besoin du travail : Un Laboratoire électrique doit respecter des condi
 - [ ] Pilotage chauffage et déshumidificateur en fonction des seuils
 - [x] Configuration des seuils et alertes sur le dashboard.
 - [x] Esp32 connecté sur le wifi
+
+> [!NOTE]
+> Le Dashboard à l'heure actuelle est uniquement reliée au compte de Nicolas Perez
