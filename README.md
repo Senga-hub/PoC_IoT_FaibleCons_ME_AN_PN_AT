@@ -12,4 +12,4 @@ Contexte/besoin du travail : Un Laboratoire électrique doit respecter des condi
 - [x] Esp32 connecté sur le wifi
 
 > [!NOTE]
-> Le Dashboard à l'heure actuelle est uniquement reliée au compte de Nicolas Perez
+> Vous pouvez accéder au [Dashboard Ada](https://io.adafruit.com/Nicolas_Perez/dashboards/miniprojet-iot) ici.
