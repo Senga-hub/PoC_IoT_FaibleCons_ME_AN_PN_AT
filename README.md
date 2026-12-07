@@ -9,7 +9,8 @@ Listes des fonctions :
 
 [x] Mise en place d’un système d’alerte avec une LED rouge s’allumant lorsque les seuils défini sont dépassé ainsi qu’un buzzer sonore lorsque nous rentrons en état critique. Envoie d’un mail au personnel concerné automatique lorsque le seuil est dépassé. Si le système ne fonctionne plus on alerte aussi.
 
-[ ] Stockage des données captées et optimisation de notre carte ainsi que sa consommation
+[x] Stockage des données captées et optimisation de notre carte ainsi que sa consommation
+//Stocké sur AdaFruit
 
 [ ] Pilotage chauffage et déshumidificateur en fonction des seuils
 
