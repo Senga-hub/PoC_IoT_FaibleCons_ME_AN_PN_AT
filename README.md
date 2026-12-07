@@ -13,6 +13,6 @@ Listes des fonctions :
 
 [ ] Pilotage chauffage et déshumidificateur en fonction des seuils
 
-[ ] Configuration des seuils sur le dashboard.
+[x] Configuration des seuils et alertes sur le dashboard.
 
 [x] Esp32 connecté sur le wifi
