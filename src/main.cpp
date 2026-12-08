@@ -24,14 +24,14 @@ esp_timer_handle_t timerBuzzer = nullptr;
 bool alerteActive = false;
 portMUX_TYPE verrouBuzzer = portMUX_INITIALIZER_UNLOCKED;
 int64_t debutAlerteUs = 0;
-#define SEUIL_HUMIDITE 30
+#define SEUIL_HUMIDITE 60.0
 // Configuration du chauffage
 #define CHAUFFAGE_PIN 18
 // Seuils de temperature et d'humidite (a adapter avec ceux qu'on a decides)
 // SEUIL_HUMIDITE (30) sert de seuil maximum pour le deshumidificateur
-#define SEUIL_TEMP_MIN 20.0
-#define SEUIL_TEMP_MAX 26.0
-#define SEUIL_HUMIDITE_MIN 20.0
+#define SEUIL_TEMP_MIN 15.0
+#define SEUIL_TEMP_MAX 35.0
+#define SEUIL_HUMIDITE_MIN 30.0
 #define HYSTERESIS_TEMP 0.5
 #define HYSTERESIS_HUM 2.0
 // Configuration du Light Sleep
